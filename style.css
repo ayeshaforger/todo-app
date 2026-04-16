@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#main-heading {
+    text-align: center;
+}
+
+.input-row, .todo-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 100px;
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-top: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+}
+
+#todo-input,
+#todo-date {
+    font-size: 15px;
+    padding: 10px 5px;
+    height: 45px;
+}
+
+.btn {
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 20px;
+    cursor: pointer;
+    height: 45px;
+    line-height: 1;
+    align-self: center;
+    width: 100%;
+}
+
+.btn-todo {
+    background-color: rgb(18, 120, 20);
+}
+
+.btn-delete {
+    background-color: rgb(87, 4, 4);
+}
+
+.todo-container span {
+    padding: 10px 5px;
+}
