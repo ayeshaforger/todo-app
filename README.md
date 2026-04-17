@@ -22,7 +22,7 @@ This is my second project. The focus was on writing cleaner, more structured Jav
 
 - Event delegation, one listener on the container handling all delete clicks.
 - The difference between static and dynamic elements, and when to use direct listeners vs delegation.
-- Caching DOM references — querying elements once.
+- Caching DOM references and querying elements once.
 - Using `data-*` attributes to pass data from HTML elements back to JS.
 - Why inline `onclick` handlers in HTML are bad practice and how to remove them properly.
 - Separating shared CSS into a base class and extending it with specific classes.
